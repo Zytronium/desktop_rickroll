@@ -1,0 +1,8 @@
+[package]
+name = "desktop_rickroll"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tao = "0.38"
+wry = "0.58"
